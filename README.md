@@ -54,7 +54,7 @@ With Pro, the plotter also draws what you give it. Add files under Options > My 
 
 Pro unlocks all 13 motifs and your own files. The key is permanent, works on two Macs and needs no account.
 
-**[Buy Pro – 45 kr](https://buy.polar.sh/polar_cl_0fWmItfEctf8ZokVSdJFstmfKhS3j3paIKeqA3wydh8)** – your key is sent by email right after purchase.
+**[Buy Pro – $4.49 / €4.49 / 45 kr](https://buy.polar.sh/polar_cl_0fWmItfEctf8ZokVSdJFstmfKhS3j3paIKeqA3wydh8)** – your key is sent by email right after purchase.
 
 1. Install the free version and open Options in System Settings > Screen Saver.
 2. Paste your key (it starts with `PLOT-`). The Mac is activated right away.
